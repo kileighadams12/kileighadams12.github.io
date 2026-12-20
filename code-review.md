@@ -8,9 +8,9 @@ title: Code Review
 
 ## Code Review
 
-Before making any enhancements, I recorded a code review that walks through all three artifacts as they originally stood, analyzes each one against a code review checklist, and lays out my plan for each enhancement.
+Before making any enhancements, I created a code review that walks through all three artifacts as they originally stood, analyzes each one against a code review checklist, and lays out my plan for each enhancement.
 
-**[Watch the code review video](PASTE-YOUR-YOUTUBE-LINK-HERE)**
+
 
 The review covers three categories:
 
